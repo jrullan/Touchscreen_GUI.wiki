@@ -8,6 +8,7 @@ The architecture of the library consists of one Canvas and several Widgets. The 
 The library provides two input widgets: Button and Numkey. 
 
 **Button**
+
 The button widget activates a function in the Arduino sketch when a touch event is detected. 
 
 **Numkey**

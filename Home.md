@@ -2,9 +2,15 @@ Welcome to the Touchscreen_GUI wiki!
 
 The purpose of the library is to enable the use of the Seeedstudio TouchShield v2.0 for HMI control applications. The library provides a subset of widgets that are useful to represent a system's status and interact with the system through several input widgets. 
 
-The architecture of the library consists of one Canvas and several Widgets. The canvas provides the layout, orientation and positioning of widgets, and also monitors the Touchscreen for any touch events. The widgets can be classified as input widgets and output widgets. An input widget allows the user to enter a value or activate a function in the Arduino. 
+The architecture of the library consists of one Canvas and several Widgets. The canvas provides the layout, orientation and positioning of widgets, and also monitors the Touchscreen for any touch events. The following figure shows an example of the capabilities of the library.
 
 ![Example 1](http://i1181.photobucket.com/albums/x437/jerullan/touchscreen_gui/example1_zpsx5rzp4px.png)
+
+This is another example.
+
+![Example 2](http://i1181.photobucket.com/albums/x437/jerullan/touchscreen_gui/example2_zpscdvnpjw4.png)
+
+The widgets can be classified as input widgets and output widgets. An input widget allows the user to enter a value or activate a function in the Arduino. 
 
 ## Input Widgets
 The library provides two input widgets: Button and Numkey. 

@@ -31,6 +31,7 @@ Also, both have a debouncing feature set by default to 200 mS. This time can be 
 
 `myButton.setDebounce(100);`
 
+    This is also code
 
 **Button**
 

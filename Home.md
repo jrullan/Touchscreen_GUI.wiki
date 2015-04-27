@@ -13,11 +13,21 @@ This is another example.
 The widgets can be classified as input widgets and output widgets. An input widget allows the user to enter a value or activate a function in the Arduino. 
 
 ## Input Widgets
-The library provides two input widgets: Button and Numkey. 
+The library provides two input widgets: Button and Numkey. Because input widgets are meant to give the Arduino a command or a parameter, these need an event handler procedure that will be executed whenever they detect that the user has pressed them.
 
 **Button**
 
-The button widget activates a function in the Arduino sketch when a touch event is detected. 
+The button widget activates an event handler function in the Arduino sketch when a touch event is detected. The buttons can be rectangular or round. 
+
+![Buttons](http://i1181.photobucket.com/albums/x437/jerullan/touchscreen_gui/button_zpsqklkvm5s.png)
+
+To configure a button as a round button, you must create the button using the syntax: 
+
+`Button myButton = Button(10,GRAY1,BLACK,GRAY2);`
+
+This syntax tells the compiler to create a round button with a radius of 10, and the background color GRAY1, the foreground color BLACK and the border color GRAY2.
+
+![Button Configuration](http://i1181.photobucket.com/albums/x437/jerullan/touchscreen_gui/button_conf_zpsni9kaj7m.png)
 
 **Numkey**
 

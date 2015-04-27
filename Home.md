@@ -17,8 +17,13 @@ The library provides two input widgets: Button and Numkey. Because input widgets
 
 To provide this function you must pass the "address" (**&**) of the function during the 'setup'. Example:
 
-`myButton.setEventHandler(&eventHandlerFunction);`
+`
+void setup(){
 
+myButton.setEventHandler(&eventHandlerFunction);
+
+}
+`
 Also, both have a debouncing feature set by default to 200 mS. This time can be set using the setDebounce function:
 
 `myButton.setDebounce(100);`

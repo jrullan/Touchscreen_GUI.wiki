@@ -59,7 +59,6 @@ The Numkey widget creates a numerical entry pad to enter a value. When the = sig
 ![Numerical Input](http://i1181.photobucket.com/albums/x437/jerullan/touchscreen_gui/numkey_zpsmi8x7kdc.png)
 
 
-
 ## Output Widgets
 The library provides three output widgets: Display, Dial and Gauge. 
 

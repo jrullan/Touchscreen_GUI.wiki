@@ -29,9 +29,17 @@ This syntax tells the compiler to create a round button with a radius of 10, and
 
 ![Button Configuration](http://i1181.photobucket.com/albums/x437/jerullan/touchscreen_gui/button_conf_zpsni9kaj7m.png)
 
+You can also configure a rectangular button using two dimensions:
+
+`Button myButton = Button(80,40,GRAY1,BLACK,GRAY2);`
+
+This syntax will create a rectangular button with 80 pixels width and 40 pixels height.
+
 **Numkey**
 
 The Numkey widget creates a numerical entry pad to enter a value. When the = sign is pressed a function in your Arduino sketch is invoked to allow you to use the value for whatever purpose.
+
+![Numerical Input](http://i1181.photobucket.com/albums/x437/jerullan/touchscreen_gui/numkey_zpsmi8x7kdc.png)
 
 ## Output Widgets
 The library provides three output widgets: Display, Dial and Gauge. 

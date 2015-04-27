@@ -17,13 +17,16 @@ The library provides two input widgets: Button and Numkey. Because input widgets
 
 To provide this function you must pass the "address" (**&**) of the function during the 'setup'. Example:
 
-`
-void setup(){
+`myButton.setEventHandler(&eventHandlerFunction);`
 
-myButton.setEventHandler(&eventHandlerFunction);
+**eventHandlerFunction** is a function that must be defined in your sketch and should be like this:
 
-}
-`
+`void eventHandlerFunction(Button* btn){...`
+
+This function will be called once every time that the button is pressed. Inside the function you can use **btn** as a pointer to the button that was pressed, allowing you to manipulate its appearance for example. 
+
+`btn->bgColor = GREEN; //Change background of button to green when pressed`
+
 Also, both have a debouncing feature set by default to 200 mS. This time can be set using the setDebounce function:
 
 `myButton.setDebounce(100);`

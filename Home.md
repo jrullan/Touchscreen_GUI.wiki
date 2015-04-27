@@ -31,7 +31,6 @@ Also, both have a debouncing feature set by default to 200 mS. This time can be 
 
 `myButton.setDebounce(100);`
 
-    This is also code
 
 **Button**
 
@@ -52,6 +51,16 @@ You can also configure a rectangular button using two dimensions:
 `Button myButton = Button(80,40,GRAY1,BLACK,GRAY2);`
 
 This syntax will create a rectangular button with 80 pixels width and 40 pixels height.
+
+More configurations:
+
+    button.setSize(80,40);
+    button.setColors(GRAY1,BLACK,WHITE);
+    button.setText("Change");
+    button.setEventHandler(&buttonEventHandler);
+    button.init();
+    button.setDebounce(100);  
+
 
 **Numkey**
 

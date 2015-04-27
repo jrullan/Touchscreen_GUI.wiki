@@ -15,6 +15,11 @@ The widgets can be classified as input widgets and output widgets. An input widg
 ## Input Widgets
 The library provides two input widgets: Button and Numkey. Because input widgets are meant to give the Arduino a command or a parameter, these need an event handler procedure that will be executed whenever they detect that the user has pressed them.
 
+Also, both have a debouncing feature set by default to 200 mS. This time can be set using the setDebounce function:
+
+`myButton.setDebounce(100);`
+
+
 **Button**
 
 The button widget activates an event handler function in the Arduino sketch when a touch event is detected. The buttons can be rectangular or round. 
@@ -40,6 +45,8 @@ This syntax will create a rectangular button with 80 pixels width and 40 pixels 
 The Numkey widget creates a numerical entry pad to enter a value. When the = sign is pressed a function in your Arduino sketch is invoked to allow you to use the value for whatever purpose.
 
 ![Numerical Input](http://i1181.photobucket.com/albums/x437/jerullan/touchscreen_gui/numkey_zpsmi8x7kdc.png)
+
+
 
 ## Output Widgets
 The library provides three output widgets: Display, Dial and Gauge. 

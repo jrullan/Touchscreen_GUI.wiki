@@ -54,12 +54,12 @@ This syntax will create a rectangular button with 80 pixels width and 40 pixels 
 
 More configurations:
 
-    button.setSize(80,40);
-    button.setColors(GRAY1,BLACK,WHITE);
-    button.setText("Change");
-    button.setEventHandler(&buttonEventHandler);
-    button.init();
-    button.setDebounce(100);  
+    button.setSize(80,40);                       //sets the size of a rectangular button
+    button.setColors(GRAY1,BLACK,WHITE);         //sets the bgColor, fgColor and borderColor
+    button.setText("Change");                    //sets the text displayed on the button
+    button.setEventHandler(&buttonEventHandler); //sets the event handler for the button
+    button.init();                               //Initializes the button (required)
+    button.setDebounce(100);                     //Change the debouncing from 200 to 100 mS
 
 
 **Numkey**

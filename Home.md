@@ -15,7 +15,7 @@ The widgets can be classified as input widgets and output widgets. An input widg
 ## Input Widgets
 The library provides two input widgets: Button and Numkey. Because input widgets are meant to give the Arduino a command or a parameter, these need an event handler procedure that will be executed whenever they detect that the user has pressed them.
 
-To provide this function you must pass the "address" of the function during the 'setup'. Example:
+To provide this function you must pass the "address" (**&**) of the function during the 'setup'. Example:
 
 `myButton.setEventHandler(&eventHandlerFunction);`
 

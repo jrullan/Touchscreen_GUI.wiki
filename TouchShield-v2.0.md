@@ -19,6 +19,6 @@ Pins Available:
 4. D3 - (Interrupt 1) and PWM
 5. D8
 6. D9 - PWM
-7. D10 - PWM
+7. D10 - (SPI CS - Not used by the shield) and PWM
 8. A4
 9. A5

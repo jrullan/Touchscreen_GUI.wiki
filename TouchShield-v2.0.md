@@ -22,3 +22,5 @@ Pins Available:
 7. D10 - (SPI CS - Not used by the shield) and PWM
 8. A4
 9. A5
+
+![](https://www.dropbox.com/s/cbnifcgpfdiu08k/20160314_222328-1.jpg?dl=0)

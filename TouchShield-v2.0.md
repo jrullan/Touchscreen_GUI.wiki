@@ -23,4 +23,4 @@ Pins Available:
 8. A4
 9. A5
 
-![](https://github.com/jrullan/Touchscreen_Gui/images/20160314_222328-1.jpg)
+![](https://github.com/jrullan/Touchscreen_GUI/blob/master/images/20160314_222328-1.jpg)

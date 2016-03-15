@@ -15,10 +15,10 @@ Pins Available:
 
 1. D0
 2. D1
-3. D2
-4. D3
+3. D2 - (Interrupt 0)
+4. D3 - (Interrupt 1) and PWM
 5. D8
-6. D9
-7. D10
+6. D9 - PWM
+7. D10 - PWM
 8. A4
 9. A5

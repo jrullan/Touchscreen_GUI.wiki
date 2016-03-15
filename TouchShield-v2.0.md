@@ -7,6 +7,18 @@ The pins used are:
 3. D5 - SD Card and screen SPI Chip Select
 4. D6 - Data/command control
 5. D7 (optional)- Backlight On/Off Control (Need to remove a jumper in the back)
-6. D11
-7. D12
-8. D13
+6. D11 - SPI (MOSI)
+7. D12 - SPI (MISO)
+8. D13 - SPI (SCK)
+
+Pins Available:
+
+1. D0
+2. D1
+3. D2
+4. D3
+5. D8
+6. D9
+7. D10
+8. A4
+9. A5

@@ -23,4 +23,4 @@ Pins Available:
 8. A4
 9. A5
 
-[](https://www.dropbox.com/s/cbnifcgpfdiu08k/20160314_222328-1.jpg?dl=0) ![](images/20160314_222328-1.jpg)
+![](images/20160314_222328-1.jpg)

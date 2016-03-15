@@ -25,6 +25,8 @@ Pins Available:
 
 ### Using the pins
 
-To make your project useful you'll probably need to use several I/O. There are 7 digital I/O's and 2 analog I/O's available in an arduino uno as shown above. 
+To make your project useful you'll probably need to use several I/O's. There are 7 digital I/O's and 2 analog I/O's available in an arduino uno as shown above. 
+
+With the use of a screw terminals shield these pins are easily accessible.  See below. 
 
 ![](https://github.com/jrullan/Touchscreen_GUI/blob/master/images/20160314_222328-1.jpg)

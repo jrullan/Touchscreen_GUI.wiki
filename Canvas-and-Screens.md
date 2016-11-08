@@ -85,7 +85,6 @@ void setup(){
 }
 
 // Event handling functions:
-
 void screenButtonEventHandler(Button* btn){
   if(numkey.entry == NULL){
     numkey.show(btn);

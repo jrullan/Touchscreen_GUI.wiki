@@ -61,9 +61,9 @@ Canvas canvas = Canvas();
 Numkey numkey = Numkey(120,180,GRAY1,BLACK,WHITE);
 
 Screen myScreen = Screen(&canvas);
-Button btnSetValue = Button(80,40,BLACK,GREEN,GRAY1);
+Button screenButton = Button(80,40,BLACK,GREEN,GRAY1);
 
-void buttonEventHandler(Button* btn){
+void screenButtonEventHandler(Button* btn){
   if(numkey.entry == NULL){
     numkey.show(btn);
   }else{
@@ -98,10 +98,10 @@ void setup(){
   canvas.add(&numkey,100,30);
 
   // Screen widget 
-  btnSetValue.setText("100");
-  btnSetValue.setEventHandler(&buttonEventHandler);
-  btnSetValue.init();
-  myScreen.add(&btnSetValue,120,50);
+  screenButton.setText("100");
+  screenButton.setEventHandler(&screenButtonEventHandler);
+  screenButton.init();
+  myScreen.add(&screenButton,120,50);
 
 }
 ```

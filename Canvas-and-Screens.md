@@ -52,4 +52,56 @@ void functionName(Buttongrid* bg, uint8_t val){}
 
 #Screens
 
-The **Screen** object represents a screen or page of the application. The scren is a group of widgets that must be presented together when set as the **`canvas.currentScreen`** attribute. As such, the screen also has a ***widgets*** collection and takes on the responsibility of drawing the widgets and passing down the events detected by the canvas.
+Besides widgets a canvas can have a **Screen** object set in its **`canvas.currentScreen`** attribute. The **Screen** object represents a screen or page of the application. The screen is a group of widgets that must be presented together when set as the **`canvas.currentScreen`** attribute. As such, the screen also has a ***widgets*** collection and takes on the responsibility of drawing the widgets and passing down the events detected by the canvas.
+
+The canvas will always process all of its widgets (if any) before the **currentScreen**. This means that the canvas widgets have precedence over the screen widgets when handling a touch event. This design provides a practical way to define navigation buttons and other widgets common to all screens that can be accessible from any screen. For example you can have a **Popup** widget or a **Numkey** widget defined in the canvas and you can reuse it in every screen you need to use it without creating a new object that will consume precious memory. A way to do this is through special **`show(Button* btn)`** methods in **Popup** and **Numkey**. Lets see an example.
+
+```c
+Canvas canvas = Canvas();
+Numkey numkey = Numkey(120,180,GRAY1,BLACK,WHITE);
+
+Screen myScreen = Screen(&canvas);
+Button btnSetValue = Button(80,40,BLACK,GREEN,GRAY1);
+
+void buttonEventHandler(Button* btn){
+  if(numkey.entry == NULL){
+    numkey.show(btn);
+  }else{
+
+    //Your code goes in here
+    if(numkey.getTextSize() > 0){
+      btn->setNum(numkey.entry);
+    }
+    //
+
+    numkey.reset();
+  }
+}
+
+void numkeyEventHandler(Numkey* nk){
+  nk->hide(); 
+  nk->targetEventHandler(nk->targetButton); 
+}
+
+
+void setup(){
+  // Canvas Setup
+  canvas.init(TFT_LANDSCAPE);
+  canvas.setDebounce(100); 
+
+  numkey.init();
+  numkey.visible = false;
+  numkey.autoremove = false; //Disable autoremove because we are using screens
+  numkey.setNumkeyEventHandler(&numkeyEventHandler);
+  numkey.setDebounce(400);
+
+  canvas.add(&numkey,100,30);
+
+  // Screen widget 
+  btnSetValue.setText("100");
+  btnSetValue.setEventHandler(&buttonEventHandler);
+  btnSetValue.init();
+  myScreen.add(&btnSetValue,120,50);
+
+}
+```

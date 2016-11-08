@@ -54,7 +54,7 @@ void functionName(Buttongrid* bg, uint8_t val){}
 
 Besides widgets a canvas can have a **Screen** object set in its **`canvas.currentScreen`** attribute. The **Screen** object represents a screen or page of the application. The screen is a group of widgets that must be presented together when set as the **`canvas.currentScreen`** attribute. As such, the screen also has a ***widgets*** collection and takes on the responsibility of drawing the widgets and passing down the events detected by the canvas.
 
-![](images/canvas_screen.png)
+![](https://github.com/jrullan/Touchscreen_GUI/blob/master/images/canvas_screen.png)
 
 The canvas will always process all of its widgets (if any) before the **currentScreen**. This means that the canvas widgets have precedence over the screen widgets when handling a touch event. This design provides a practical way to define navigation buttons and other widgets common to all screens that can be accessible from any screen. For example you can have a **Popup** widget or a **Numkey** widget defined in the canvas and you can reuse it in every screen you need to use it without creating a new object that will consume precious memory. A way to do this is through special **`show(Button* btn)`** methods in **Popup** and **Numkey**. Lets see an example.
 

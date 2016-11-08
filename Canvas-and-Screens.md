@@ -63,27 +63,6 @@ Numkey numkey = Numkey(120,180,GRAY1,BLACK,WHITE);
 Screen myScreen = Screen(&canvas);
 Button screenButton = Button(80,40,BLACK,GREEN,GRAY1);
 
-void screenButtonEventHandler(Button* btn){
-  if(numkey.entry == NULL){
-    numkey.show(btn);
-  }else{
-
-    //Your code goes in here
-    if(numkey.getTextSize() > 0){
-      btn->setNum(numkey.entry);
-    }
-    //
-
-    numkey.reset();
-  }
-}
-
-void numkeyEventHandler(Numkey* nk){
-  nk->hide(); 
-  nk->targetEventHandler(nk->targetButton); 
-}
-
-
 void setup(){
   // Canvas Setup
   canvas.init(TFT_LANDSCAPE);
@@ -103,5 +82,27 @@ void setup(){
   screenButton.init();
   myScreen.add(&screenButton,120,50);
 
+}
+
+// Event handling functions:
+
+void screenButtonEventHandler(Button* btn){
+  if(numkey.entry == NULL){
+    numkey.show(btn);
+  }else{
+
+    //Your code goes in here
+    if(numkey.getTextSize() > 0){
+      btn->setNum(numkey.entry);
+    }
+    //
+
+    numkey.reset();
+  }
+}
+
+void numkeyEventHandler(Numkey* nk){
+  nk->hide(); 
+  nk->targetEventHandler(nk->targetButton); 
 }
 ```

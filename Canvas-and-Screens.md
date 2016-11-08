@@ -103,6 +103,6 @@ void screenButtonEventHandler(Button* btn){
 
 void numkeyEventHandler(Numkey* nk){
   nk->hide(); 
-  nk->targetEventHandler(nk->targetButton); 
+  nk->targetEventHandler(); 
 }
 ```

@@ -42,10 +42,10 @@ void loop(){
 The signature of a function that can be used as an event handler for a **Button** widget is **`void functionName(Button* btn)`**. Most widgets that accept events (with property isButton set to true) will have a similar signature. The following are the signature of the typical widgets:
 
 ```c
-void functionName(Button* btn)
-void functionName(Numkey* nk)
-void functionName(Popup* p,unsigned char val)
-void functionName(Buttongrid* bg, uint8_t val){
+void functionName(Button* btn){}
+void functionName(Numkey* nk){}
+void functionName(Popup* p,unsigned char val){}
+void functionName(Buttongrid* bg, uint8_t val){}
 ```
 
 > Note: Because we are using references to other functions we need to use the ***&*** symbol before the name of the function. Officially, Arduino discourages the use of libraries that requires this type of references, but to provide the functionality and versatility of this library we need to pass addresses extensively throughout the library and sketch.

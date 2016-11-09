@@ -52,7 +52,7 @@ void functionName(Buttongrid* bg, uint8_t val){}
 
 #Screens
 
-Besides widgets a canvas can have a **Screen** object set in its **`canvas.currentScreen`** attribute. The **Screen** object represents a screen or page of the application. The screen is a group of widgets that must be presented together when set as the **`canvas.currentScreen`** attribute. As such, the screen also has a ***widgets*** collection and takes on the responsibility of drawing the widgets and passing down the events detected by the canvas.
+Besides widgets a canvas can have a **Screen** object set in its **`canvas.currentScreen`** attribute. The **Screen** object represents a screen or page of the application. The screen is a group of widgets that must be presented together. You can define multiple screens and each screen should have its own widgets. The screen keeps track of its widgets in the ***widgets*** attribute and takes on the responsibility of drawing the widgets and passing down the events detected by the canvas.
 
 ![](https://github.com/jrullan/Touchscreen_GUI/blob/master/images/canvas_screen.png)
 

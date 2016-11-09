@@ -84,6 +84,7 @@ void setup(){
   screenButton.init();
   myScreen.add(&screenButton,120,50);
 
+  canvas.setScreen(&myScreen); // sets it as the current screen
 }
 
 // Event handling functions:

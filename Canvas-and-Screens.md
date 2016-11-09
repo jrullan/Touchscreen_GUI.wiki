@@ -56,7 +56,7 @@ Besides widgets a canvas can have a **Screen** object set in its **`canvas.curre
 
 ![](https://github.com/jrullan/Touchscreen_GUI/blob/master/images/canvas_screen.png)
 
-The canvas will always process all of its widgets (if any) before the **currentScreen**. This means that the canvas widgets have precedence over the screen widgets when handling a touch event. This design provides a practical way to define navigation buttons and other widgets common to all screens that can be accessible from any screen. For example you can have a **Popup** widget or a **Numkey** widget defined in the canvas and you can reuse it in every screen you need to use it without creating a new object that will consume precious memory. A way to do this is through special **`show(Button* btn)`** methods in **Popup** and **Numkey**. Lets see an example.
+When a touch event is detected it will be first routed to the canvas widgets, then it will be allowed to go to the **currentScreen**. This means that the canvas widgets have precedence over the screen widgets when handling a touch event. If you are using a screen, then widgets added to the canvas will be drawn on top of the screen widgets and will first receive the touch event. This design provides a practical way to define navigation buttons and other widgets common to all screens that can be accessible from any screen. For example you can have a **Popup** widget or a **Numkey** widget defined in the canvas and you can reuse it in every screen you need to use it without creating a new object that will consume precious memory. A way to do this is through special **`show(Button* btn)`** methods in **Popup** and **Numkey**. Lets see an example.
 
 ```c
 Canvas canvas = Canvas();

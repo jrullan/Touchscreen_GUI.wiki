@@ -2,7 +2,7 @@ Welcome to the Touchscreen_GUI wiki!
 
 The purpose of the library is to enable the use of the Seeedstudio TouchShield v2.0 or similar TFT touchscreens based on the ILI9341 chip for HMI control applications. The library provides a subset of widgets that are useful to represent a system's status and interact with the system through several input widgets. 
 
-The architecture of the library consists of one Canvas, a Touch object, a Point object, Screens and Widgets. The canvas provides the layout, orientation and positioning of Screens and Widgets, and also monitors the Touch object for any touch events. If a touch event is detected then it returns a Point object that represents the coordinates of the touch event in relation with the Widgets drawn on the Canvas. 
+The architecture of the library consists of one **Canvas**, a **Touch object**, a **Point object**, **Screens** and **Widgets**. The canvas provides the layout, orientation and positioning of Screens and Widgets, and also monitors the Touch object for any touch events. If a touch event is detected then it returns a Point object that represents the coordinates of the touch event in relation with the Widgets drawn on the Canvas. 
 
 The following figures shows some examples of possible uses:
 ![Example 1](http://i1181.photobucket.com/albums/x437/jerullan/touchscreen_gui/example1_zpsx5rzp4px.png)

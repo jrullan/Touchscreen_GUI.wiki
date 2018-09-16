@@ -113,9 +113,6 @@ void welcomeMessage(){
   terminal.print("of the library. Enjoy!");  
 }
 
-//==================================
-// SETUP
-//==================================
 void guiSetup(){
   canvas.init();
 
@@ -191,12 +188,6 @@ void guiSetup(){
   btnButtons.setText("Btns");
   btnButtons.setDebounce(200);
   btnButtons.init();
-
-  numkey.setSize(120,180);
-  numkey.setColors(GRAY1,BLACK,WHITE);
-  numkey.init();
-  numkey.setNumkeyEventHandler(&numkeyEventHandler);
-  numkey.setDebounce(100);
   
   header.setText("Main Screen",false);
   terminal.setColors(BLACK,WHITE,WHITE);
@@ -211,6 +202,9 @@ void guiSetup(){
   welcomeMessage();
 }
 
+//==================================
+// SETUP
+//==================================
 void setup() {
   Serial.begin(115200);
   guiSetup();
@@ -220,11 +214,6 @@ void setup() {
 // LOOP
 //==================================
 void loop() {
-  // Scan for touch events
-  // Every widget is notified and passed
-  // the coordinates of the event. 
-  // The corresponding widget invokes it's event
-  // handler to react to the event.
   canvas.scan();
 }
 

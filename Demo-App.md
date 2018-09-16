@@ -30,7 +30,6 @@ Canvas_STMPE610 canvas = Canvas_STMPE610(TFT_PORTRAIT,BLACK);
 Display header = Display(240,40,BLUE,WHITE,WHITE,20);
 Display title = Display(20);
 Terminal terminal = Terminal(240,50,TERMINAL_SCROLL_UP);
-Numkey numkey = Numkey();
 Button btnMain = Button();
 Button btnDial = Button();
 Button btnButtons = Button();
@@ -47,7 +46,10 @@ IconButton btnBulb = IconButton(50,50,lightbulb_off,lightbulb_on);
 IconButton btnSlider = IconButton(60,30,slider_off,slider_on);
 
 const char increment = 1;
+```
 
+Most of the widgets have events callback routines that automatically invoked when an event is detected by a widget's checktouch method.
+```c++
 //==================================
 // EVENT HANDLING ROUTINES
 //==================================
@@ -112,7 +114,11 @@ void welcomeMessage(){
   terminal.print("This demo shows up some features",GREEN);
   terminal.print("of the library. Enjoy!");  
 }
+```
 
+Now the configuration of the GUI elements:
+
+```c++
 void guiSetup(){
   canvas.init();
 

@@ -1,3 +1,5 @@
+The demo application is a complete GUI application that shows the features of the library and some of the implemented widgets. This demo demonstrates an application consisting of a title, a screen, navigation buttons, a terminal, a Dial widget and Icon Buttons. The following diagram represents the application components and their relationship.
+
 ![](http://i1181.photobucket.com/albums/x437/jerullan/Touchscreen_GUI%20Demo_zpsip1d1k4z.png)
 
 We need to first include the canvas library depending on the type of touchscreen we are going to use. The canvas is the main object of the library and all other widgets are added to a canvas or a screen. The canvas has only one current screen object at a time.

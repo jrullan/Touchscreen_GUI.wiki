@@ -118,7 +118,7 @@ void welcomeMessage(){
 }
 ```
 
-Now the configuration of the GUI elements:
+Each of the GUI components must be configured. We put all the configuration code in the following function guiSetup():
 
 ```c++
 void guiSetup(){
@@ -209,6 +209,10 @@ void guiSetup(){
 
   welcomeMessage();
 }
+```
+Once all configuration has been done we simply call it in our setup() function. Then in the loop section we just need to call canvas.scan() method which checks for a touch event to occur and if it does it sends the event to every widget until one of them handles the event.
+
+```c++
 
 //==================================
 // SETUP

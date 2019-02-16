@@ -1,4 +1,4 @@
-#Canvas
+# Canvas
 
 The **Canvas** is the main class responsible for drawing the **widgets** and for detecting the touch events on the screen. The canvas has a ***widgets*** collection where it stores a pointer to each widget added to the canvas. The canvas main method is the **`scan()`** method. Typically in the `loop()` function of your Arduino sketch this is the only function called. 
 
@@ -50,7 +50,7 @@ void functionName(Buttongrid* bg, uint8_t val){}
 
 > Note: Because we are using references to other functions we need to use the ***&*** symbol before the name of the function. Officially, Arduino discourages the use of libraries that requires this type of references, but to provide the functionality and versatility of this library we need to pass addresses extensively throughout the library and sketch.
 
-#Screens
+# Screens
 
 Besides widgets a canvas can have a **Screen** object set in its **`canvas.currentScreen`** attribute. The **Screen** object represents a screen or page of the application. The screen is a group of widgets that must be presented together. You can define multiple screens and each screen should have its own widgets. The screen keeps track of its widgets in the ***widgets*** attribute and takes on the responsibility of drawing the widgets and passing down the events detected by the canvas.
 
